@@ -1,0 +1,12 @@
+#container{
+    border: 1px solid black;
+    height: 400px;
+    width: 650px;
+    margin: 50px auto;
+}
+
+img{
+    height: 400px;
+    width: 650px;
+    width: 100%;
+}
